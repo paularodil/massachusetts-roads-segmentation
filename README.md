@@ -89,14 +89,26 @@ Se utiliza un subconjunto del **[Massachusetts Roads Dataset](https://www.cs.tor
 
 ### Pipeline general
 
-```mermaid
-flowchart LR
-    A[Imagen aérea<br/>1500×1500 RGB] --> B[Extracción de<br/>características<br/>61 columnas]
-    B --> C[Clasificador<br/>MLP]
-    C --> D[Mapa de<br/>probabilidad]
-    D --> E[Umbral por<br/>histéresis]
-    E --> F[Morfología y filtros<br/>apertura · cierre<br/>área · esqueleto]
-    F --> G[Máscara binaria<br/>de carreteras]
+```text
+Imagen aérea (1500×1500 RGB)
+            │
+            ▼
+Extracción de características (61 columnas)
+            │
+            ▼
+Clasificador MLP
+            │
+            ▼
+Mapa de probabilidad
+            │
+            ▼
+Umbral por histéresis
+            │
+            ▼
+Morfología y filtros (apertura · cierre · área · esqueleto)
+            │
+            ▼
+Máscara binaria de carreteras
 ```
 
 ### Extracción de características
