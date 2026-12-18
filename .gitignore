@@ -1,0 +1,18 @@
+# Datos (se descargan aparte; la lista de imágenes sí se sube)
+DataSet_1/roads/
+
+# Modelos y mapas generados (pesados, se regeneran al ejecutar)
+*.pkl
+*.joblib
+
+# Entorno virtual
+.venv/
+
+# Jupyter y Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
+Thumbs.db
