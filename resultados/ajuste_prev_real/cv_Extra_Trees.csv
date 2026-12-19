@@ -1,0 +1,9 @@
+params,mean_test_score,std_test_score,mean_fit_time
+"{'n_estimators': 200, 'min_samples_leaf': 3, 'max_features': 'sqrt'}",0.5635739047521617,0.065868422219001,22.664400243759154
+"{'n_estimators': 200, 'min_samples_leaf': 5, 'max_features': 0.5}",0.561657028075108,0.06223750115135511,36.65997242927551
+"{'n_estimators': 100, 'min_samples_leaf': 10, 'max_features': 0.5}",0.5603947531577937,0.06741114279420374,20.84605989456177
+"{'n_estimators': 200, 'min_samples_leaf': 10, 'max_features': 0.5}",0.5601670650586139,0.06978450673441872,44.16392045021057
+"{'n_estimators': 300, 'min_samples_leaf': 5, 'max_features': 'sqrt'}",0.5574134990020835,0.06891512168623452,35.13529686927795
+"{'n_estimators': 200, 'min_samples_leaf': 1, 'max_features': 0.5}",0.5561297871349676,0.05366571538374351,45.70625581741333
+"{'n_estimators': 100, 'min_samples_leaf': 10, 'max_features': 'sqrt'}",0.5468251671486373,0.07844965128551928,8.319820356369018
+"{'n_estimators': 100, 'min_samples_leaf': 20, 'max_features': 0.3}",0.5456757526532907,0.08261562507848634,10.440336990356446

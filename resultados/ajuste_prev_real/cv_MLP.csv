@@ -1,0 +1,7 @@
+params,mean_test_score,std_test_score,mean_fit_time
+"{'mlpclassifier__hidden_layer_sizes': (128, 64), 'mlpclassifier__batch_size': 512, 'mlpclassifier__alpha': 0.1}",0.5877400922604786,0.06084399932800006,353.356122636795
+"{'mlpclassifier__hidden_layer_sizes': (64,), 'mlpclassifier__batch_size': 512, 'mlpclassifier__alpha': 0.1}",0.5839749723707541,0.08073864743300477,96.56644535064697
+"{'mlpclassifier__hidden_layer_sizes': (64,), 'mlpclassifier__batch_size': 256, 'mlpclassifier__alpha': 0.1}",0.5829636097559215,0.07511362428015153,83.13930678367615
+"{'mlpclassifier__hidden_layer_sizes': (64,), 'mlpclassifier__batch_size': 1024, 'mlpclassifier__alpha': 0.0001}",0.5785362857027215,0.07129375863558424,103.5582435131073
+"{'mlpclassifier__hidden_layer_sizes': (100, 50), 'mlpclassifier__batch_size': 1024, 'mlpclassifier__alpha': 0.0001}",0.5740244829608991,0.06914380460922624,233.60612354278564
+"{'mlpclassifier__hidden_layer_sizes': (256, 128), 'mlpclassifier__batch_size': 256, 'mlpclassifier__alpha': 0.01}",0.5657079015468642,0.05209730831941492,1255.974336004257
