@@ -237,8 +237,10 @@ El recall (0,715) supera a la precisión (0,546): el sistema recupera buena part
 │   └── roads/                      # Datos (no incluidos, ver Instalación)
 │       ├── sat/                    #   Imágenes aéreas
 │       └── gt/                     #   Máscaras de referencia (ground truth)
-├── resultados/                     # Tablas de resultados (CSV) generadas por el notebook
+├── resultados/                     # Tablas de resultados generadas por el notebook
+│   └── ajuste_prev_real/           #   Búsqueda de hiperparámetros (CSV y JSON)
 ├── requirements.txt                # Dependencias
+├── .gitignore
 ├── LICENSE
 └── README.md
 ```
